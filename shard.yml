@@ -6,7 +6,11 @@ authors:
 
 targets:
   littleweb:
-    main: src/littleweb.cr
+    main: src/main.cr
+
+dependencies:
+  kemal:
+    github: kemalcr/kemal
 
 crystal: '>= 1.19.1'
 
