@@ -75,7 +75,7 @@ get "/" do |env|
 end
 
 get "/whoisthis" do |env|
-  send_file env, "./public/judy.jpg"
+  send_file env, "/home/ecs-user/project/web/public/solo.jpg"
 end
 
 Kemal.run

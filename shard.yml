@@ -6,7 +6,7 @@ authors:
 
 targets:
   littleweb:
-    main: src/main.cr
+    main: src/littleweb.cr
 
 dependencies:
   kemal:
