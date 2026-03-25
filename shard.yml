@@ -1,0 +1,13 @@
+name: littleweb
+version: 0.1.0
+
+authors:
+  - RetiredGuitar64 <retiredguitar64@qq.com>
+
+targets:
+  littleweb:
+    main: src/littleweb.cr
+
+crystal: '>= 1.19.1'
+
+license: MIT
